@@ -1,1 +1,1 @@
-footer
+<p align="center">GCES 2018.2 - Merenda +</p>
