@@ -1,4 +1,4 @@
-# Relatório sprint 1
+# Relatório sprint 2
 
 ## Estado das issues
 
@@ -6,7 +6,13 @@
 - [x] Colocar ícone no app (#180)
 - [ ] [Débito sprint 1] Validação dos campos (#166)
 
-## Comentários
+## Ações tomadas pela equipe
+
+O tempo de 4 horas por semana na sala de aula se mostrou deveras insuficiente para a equipe, considerando a curva de aprendizado e diversos outros fatores, como falta dos membros. A equipe então passou a dedicar mais tempo - alguns já o faziam - para a matéria fora da sala de aula.
+
+Essa ação será mantida até a equipe conseguir produzir o necessário no período da aula.
+
+## Comentários das issues
 
 ### #180 Colocar ícone no app:
 
