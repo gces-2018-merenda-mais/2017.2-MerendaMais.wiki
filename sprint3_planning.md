@@ -1,4 +1,4 @@
-# Planejamento sprint 2
+# Planejamento sprint 3
 
 ## Issues e atividades
 
