@@ -52,7 +52,7 @@ Outras imagens relacionadas à issue:
 
 - Foi diagnosticado tambem que o projeto está correndo em um ambiente node=6.11.2 e npm=3.10.10, e as versões LTS mais recentes são `node 8.12.0` e `npm 6.4.1`. Ambas as dependências terão sua manutenção suspensa em abril de 2019 [fonte](https://github.com/nodejs/Release#release-schedule).
 
-- Também foi diagnosticado que a funcionalidade de escolha de localização para a reunião, no formulário em questão, não  está implementada na ranch master. O botão, como mostrado abaixo, possui uma action para o click que executa uma arrow function vazia.
+- Também foi diagnosticado que a funcionalidade de escolha de localização para a reunião, no formulário em questão, não  está implementada na branch master. O botão, como mostrado abaixo, possui uma action para o click que executa uma arrow function vazia.
 
   ``````text
   // ScheduleMeeting.js
