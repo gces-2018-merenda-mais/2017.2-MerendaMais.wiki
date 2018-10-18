@@ -18,3 +18,5 @@
 
 - [Inicial](https://github.com/gces-2018-merenda-mais/2017.2-MerendaMais/wiki/merenda_init.pdf)
 - [Show me the code 01](https://github.com/gces-2018-merenda-mais/2017.2-MerendaMais/wiki/merenda_show_me_the_code_1.pdf)
+- [Show me the code 02](https://github.com/gces-2018-merenda-mais/2017.2-MerendaMais/wiki/merenda_show_me_the_code_2.pdf)
+
